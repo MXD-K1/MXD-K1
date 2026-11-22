@@ -14,9 +14,9 @@
 <!--END_SECTION:activity-->
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-594%20hrs%2039%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-595%20hrs%2032%20mins-blue?style=flat)
 
-![Profile Views](http://img.shields.io/badge/Profile%20Views-12-blue?style=flat)
+![Profile Views](http://img.shields.io/badge/Profile%20Views-7-blue?style=flat)
 
 ![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-2.69%20million%20lines%20of%20code-blue?style=flat)
 
@@ -59,14 +59,14 @@ Sunday                   540 commits         ███░░░░░░░░�
 🕑︎ Time Zone: Asia/Aden
 
 💬 Programming Languages: 
-C                        10 hrs 35 mins      ██████████████████░░░░░░░   70.29 % 
-C/C++                    2 hrs 7 mins        ████░░░░░░░░░░░░░░░░░░░░░   14.08 % 
-Makefile                 56 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   06.27 % 
-Markdown                 44 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.87 % 
-C/C                      40 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.45 % 
+C                        9 hrs 56 mins       ██████████████████░░░░░░░   71.52 % 
+C/C++                    1 hr 53 mins        ███░░░░░░░░░░░░░░░░░░░░░░   13.59 % 
+Makefile                 43 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   05.17 % 
+Markdown                 41 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.97 % 
+C/C                      37 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.54 % 
 
 🔥 Editors: 
-CLion                    15 hrs 4 mins       █████████████████████████   100.00 % 
+CLion                    13 hrs 53 mins      █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
@@ -92,7 +92,7 @@ Jupyter Notebook         1 repo              █░░░░░░░░░░�
 ![Lines of Code chart](https://raw.githubusercontent.com/MXD-K1/MXD-K1/main/assets/bar_graph.png)
 
 
- Last Updated on 21/11/2026 14:30:29 UTC
+ Last Updated on 22/11/2026 14:25:38 UTC
 <!--END_SECTION:waka-->
 
 -----------------------------------
