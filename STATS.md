@@ -59,14 +59,14 @@ Sunday                   540 commits         ███░░░░░░░░�
 🕑︎ Time Zone: Asia/Aden
 
 💬 Programming Languages: 
-C                        9 hrs 56 mins       ██████████████████░░░░░░░   71.52 % 
-C/C++                    1 hr 53 mins        ███░░░░░░░░░░░░░░░░░░░░░░   13.59 % 
-Makefile                 43 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   05.17 % 
-Markdown                 41 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.97 % 
-C/C                      37 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.54 % 
+C                        8 hrs 3 mins        ████████████████████░░░░░   78.34 % 
+C/C++                    1 hr 4 mins         ███░░░░░░░░░░░░░░░░░░░░░░   10.44 % 
+Markdown                 41 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   06.71 % 
+C/C                      23 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.84 % 
+Makefile                 2 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.43 % 
 
 🔥 Editors: 
-CLion                    13 hrs 53 mins      █████████████████████████   100.00 % 
+CLion                    10 hrs 17 mins      █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
@@ -92,7 +92,7 @@ Jupyter Notebook         1 repo              █░░░░░░░░░░�
 ![Lines of Code chart](https://raw.githubusercontent.com/MXD-K1/MXD-K1/main/assets/bar_graph.png)
 
 
- Last Updated on 22/11/2026 14:25:38 UTC
+ Last Updated on 23/11/2026 17:49:49 UTC
 <!--END_SECTION:waka-->
 
 -----------------------------------
