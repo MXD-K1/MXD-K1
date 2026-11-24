@@ -14,9 +14,9 @@
 <!--END_SECTION:activity-->
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-595%20hrs%2032%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-595%20hrs%2037%20mins-blue?style=flat)
 
-![Profile Views](http://img.shields.io/badge/Profile%20Views-7-blue?style=flat)
+![Profile Views](http://img.shields.io/badge/Profile%20Views-6-blue?style=flat)
 
 ![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-2.69%20million%20lines%20of%20code-blue?style=flat)
 
@@ -24,7 +24,7 @@
 
 > 📦 218.4 kB Used in GitHub's Storage 
  > 
-> 🏆 334 Contributions in the Year 2026
+> 🏆 338 Contributions in the Year 2026
  > 
 > 💼 Opted to Hire
  > 
@@ -35,21 +35,21 @@
 **I'm an Early 🐤** 
 
 ```text
-🌞 Morning                1454 commits        ████████░░░░░░░░░░░░░░░░░   31.11 % 
-🌆 Daytime                1069 commits        ██████░░░░░░░░░░░░░░░░░░░   22.88 % 
-🌃 Evening                1899 commits        ██████████░░░░░░░░░░░░░░░   40.64 % 
+🌞 Morning                1454 commits        ████████░░░░░░░░░░░░░░░░░   31.09 % 
+🌆 Daytime                1073 commits        ██████░░░░░░░░░░░░░░░░░░░   22.94 % 
+🌃 Evening                1899 commits        ██████████░░░░░░░░░░░░░░░   40.60 % 
 🌙 Night                  251 commits         █░░░░░░░░░░░░░░░░░░░░░░░░   05.37 % 
 ```
 📅 **I'm Most Productive on Thursday** 
 
 ```text
-Monday                   419 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   08.97 % 
-Tuesday                  577 commits         ███░░░░░░░░░░░░░░░░░░░░░░   12.35 % 
-Wednesday                579 commits         ███░░░░░░░░░░░░░░░░░░░░░░   12.39 % 
-Thursday                 1000 commits        █████░░░░░░░░░░░░░░░░░░░░   21.40 % 
-Friday                   683 commits         ████░░░░░░░░░░░░░░░░░░░░░   14.62 % 
-Saturday                 875 commits         █████░░░░░░░░░░░░░░░░░░░░   18.72 % 
-Sunday                   540 commits         ███░░░░░░░░░░░░░░░░░░░░░░   11.56 % 
+Monday                   419 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   08.96 % 
+Tuesday                  581 commits         ███░░░░░░░░░░░░░░░░░░░░░░   12.42 % 
+Wednesday                579 commits         ███░░░░░░░░░░░░░░░░░░░░░░   12.38 % 
+Thursday                 1000 commits        █████░░░░░░░░░░░░░░░░░░░░   21.38 % 
+Friday                   683 commits         ████░░░░░░░░░░░░░░░░░░░░░   14.60 % 
+Saturday                 875 commits         █████░░░░░░░░░░░░░░░░░░░░   18.71 % 
+Sunday                   540 commits         ███░░░░░░░░░░░░░░░░░░░░░░   11.55 % 
 ```
 
 
@@ -59,14 +59,14 @@ Sunday                   540 commits         ███░░░░░░░░�
 🕑︎ Time Zone: Asia/Aden
 
 💬 Programming Languages: 
-C                        8 hrs 3 mins        ████████████████████░░░░░   78.34 % 
-C/C++                    1 hr 4 mins         ███░░░░░░░░░░░░░░░░░░░░░░   10.44 % 
-Markdown                 41 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   06.71 % 
-C/C                      23 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.84 % 
-Makefile                 2 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.43 % 
+C                        7 hrs 24 mins       ████████████████████░░░░░   78.02 % 
+C/C++                    51 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   09.05 % 
+Markdown                 41 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   07.30 % 
+C/C                      23 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.15 % 
+Text                     4 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.79 % 
 
 🔥 Editors: 
-CLion                    10 hrs 17 mins      █████████████████████████   100.00 % 
+CLion                    9 hrs 29 mins       █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
@@ -92,7 +92,7 @@ Jupyter Notebook         1 repo              █░░░░░░░░░░�
 ![Lines of Code chart](https://raw.githubusercontent.com/MXD-K1/MXD-K1/main/assets/bar_graph.png)
 
 
- Last Updated on 23/11/2026 17:49:49 UTC
+ Last Updated on 24/11/2026 17:21:55 UTC
 <!--END_SECTION:waka-->
 
 -----------------------------------
