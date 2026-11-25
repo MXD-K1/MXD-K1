@@ -14,9 +14,9 @@
 <!--END_SECTION:activity-->
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-595%20hrs%2037%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-599%20hrs%2034%20mins-blue?style=flat)
 
-![Profile Views](http://img.shields.io/badge/Profile%20Views-6-blue?style=flat)
+![Profile Views](http://img.shields.io/badge/Profile%20Views-7-blue?style=flat)
 
 ![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-2.69%20million%20lines%20of%20code-blue?style=flat)
 
@@ -24,7 +24,7 @@
 
 > 📦 218.4 kB Used in GitHub's Storage 
  > 
-> 🏆 338 Contributions in the Year 2026
+> 🏆 341 Contributions in the Year 2026
  > 
 > 💼 Opted to Hire
  > 
@@ -59,14 +59,16 @@ Sunday                   540 commits         ███░░░░░░░░�
 🕑︎ Time Zone: Asia/Aden
 
 💬 Programming Languages: 
-C                        7 hrs 24 mins       ████████████████████░░░░░   78.02 % 
-C/C++                    51 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   09.05 % 
-Markdown                 41 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   07.30 % 
-C/C                      23 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.15 % 
-Text                     4 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.79 % 
+C                        6 hrs 16 mins       ██████████████░░░░░░░░░░░   54.41 % 
+Python                   2 hrs 15 mins       █████░░░░░░░░░░░░░░░░░░░░   19.59 % 
+YAML                     58 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   08.48 % 
+C/C++                    42 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   06.11 % 
+Markdown                 39 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   05.66 % 
 
 🔥 Editors: 
-CLion                    9 hrs 29 mins       █████████████████████████   100.00 % 
+CLion                    8 hrs 52 mins       ███████████████████░░░░░░   77.05 % 
+PyCharm                  2 hrs 24 mins       █████░░░░░░░░░░░░░░░░░░░░   20.96 % 
+Visual Studio            13 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.99 % 
 ```
 
 🤖 **AI Coding This Week** 
@@ -78,11 +80,11 @@ No AI Coding Activity Tracked This Week
 **I Mostly Code in C** 
 
 ```text
-C                        13 repos            █████████░░░░░░░░░░░░░░░░   36.11 % 
-Python                   12 repos            ████████░░░░░░░░░░░░░░░░░   33.33 % 
-C++                      1 repo              █░░░░░░░░░░░░░░░░░░░░░░░░   02.78 % 
-Shell                    1 repo              █░░░░░░░░░░░░░░░░░░░░░░░░   02.78 % 
-Jupyter Notebook         1 repo              █░░░░░░░░░░░░░░░░░░░░░░░░   02.78 % 
+C                        13 repos            █████████░░░░░░░░░░░░░░░░   35.14 % 
+Python                   12 repos            ████████░░░░░░░░░░░░░░░░░   32.43 % 
+C++                      1 repo              █░░░░░░░░░░░░░░░░░░░░░░░░   02.70 % 
+Shell                    1 repo              █░░░░░░░░░░░░░░░░░░░░░░░░   02.70 % 
+Jupyter Notebook         1 repo              █░░░░░░░░░░░░░░░░░░░░░░░░   02.70 % 
 ```
 
 
@@ -92,7 +94,7 @@ Jupyter Notebook         1 repo              █░░░░░░░░░░�
 ![Lines of Code chart](https://raw.githubusercontent.com/MXD-K1/MXD-K1/main/assets/bar_graph.png)
 
 
- Last Updated on 24/11/2026 17:21:55 UTC
+ Last Updated on 25/11/2026 17:02:58 UTC
 <!--END_SECTION:waka-->
 
 -----------------------------------
