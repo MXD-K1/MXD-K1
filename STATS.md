@@ -14,7 +14,7 @@
 <!--END_SECTION:activity-->
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-604%20hrs%2045%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-610%20hrs%209%20mins-blue?style=flat)
 
 ![Profile Views](http://img.shields.io/badge/Profile%20Views-6-blue?style=flat)
 
@@ -59,17 +59,17 @@ Sunday                   538 commits         ███░░░░░░░░�
 🕑︎ Time Zone: Asia/Aden
 
 💬 Programming Languages: 
-Python                   3 hrs 5 mins        ███████░░░░░░░░░░░░░░░░░░   27.51 % 
-C                        1 hr 54 mins        ████░░░░░░░░░░░░░░░░░░░░░   17.00 % 
-JSON                     1 hr 31 mins        ███░░░░░░░░░░░░░░░░░░░░░░   13.49 % 
-JavaScript               1 hr 26 mins        ███░░░░░░░░░░░░░░░░░░░░░░   12.83 % 
-YAML                     1 hr 11 mins        ███░░░░░░░░░░░░░░░░░░░░░░   10.67 % 
+JavaScript               5 hrs 2 mins        ████████░░░░░░░░░░░░░░░░░   32.50 % 
+Python                   4 hrs 42 mins       ████████░░░░░░░░░░░░░░░░░   30.32 % 
+JSON                     1 hr 41 mins        ███░░░░░░░░░░░░░░░░░░░░░░   10.93 % 
+YAML                     1 hr 11 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   07.72 % 
+C                        55 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   06.00 % 
 
 🔥 Editors: 
-WebStorm                 4 hrs 20 mins       ██████████░░░░░░░░░░░░░░░   38.54 % 
-CLion                    3 hrs 24 mins       ████████░░░░░░░░░░░░░░░░░   30.34 % 
-PyCharm                  3 hrs 16 mins       ███████░░░░░░░░░░░░░░░░░░   29.08 % 
-Visual Studio            13 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.04 % 
+WebStorm                 8 hrs 7 mins        █████████████░░░░░░░░░░░░   52.33 % 
+PyCharm                  4 hrs 53 mins       ████████░░░░░░░░░░░░░░░░░   31.48 % 
+CLion                    2 hrs 17 mins       ████░░░░░░░░░░░░░░░░░░░░░   14.72 % 
+Visual Studio            13 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.47 % 
 ```
 
 🤖 **AI Coding This Week** 
@@ -95,7 +95,7 @@ Jupyter Notebook         1 repo              █░░░░░░░░░░�
 ![Lines of Code chart](https://raw.githubusercontent.com/MXD-K1/MXD-K1/main/assets/bar_graph.png)
 
 
- Last Updated on 27/11/2026 16:29:07 UTC
+ Last Updated on 28/11/2026 15:21:03 UTC
 <!--END_SECTION:waka-->
 
 -----------------------------------
