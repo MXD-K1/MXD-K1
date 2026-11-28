@@ -9,8 +9,8 @@
 -----------------------------------
 
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#138](https://github.com/codehubbers/OrbitOS/pull/138) in [codehubbers/OrbitOS](https://github.com/codehubbers/OrbitOS)
-2. 🗣 Commented on [#128](https://github.com/antirez/kilo/pull/128#issuecomment-7201704422) in [antirez/kilo](https://github.com/antirez/kilo)
+1. 🗣 Commented on [#84](https://github.com/codehubbers/OrbitOS/issues/84#issuecomment-7235757079) in [codehubbers/OrbitOS](https://github.com/codehubbers/OrbitOS)
+2. ❗ Opened issue [#142](https://github.com/codehubbers/OrbitOS/issues/142) in [codehubbers/OrbitOS](https://github.com/codehubbers/OrbitOS)
 <!--END_SECTION:activity-->
 
 <!--START_SECTION:waka-->
