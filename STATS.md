@@ -14,9 +14,9 @@
 <!--END_SECTION:activity-->
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-610%20hrs%209%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-614%20hrs-blue?style=flat)
 
-![Profile Views](http://img.shields.io/badge/Profile%20Views-6-blue?style=flat)
+![Profile Views](http://img.shields.io/badge/Profile%20Views-10-blue?style=flat)
 
 ![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-2.68%20million%20lines%20of%20code-blue?style=flat)
 
@@ -24,7 +24,7 @@
 
 > 📦 218.4 kB Used in GitHub's Storage 
  > 
-> 🏆 350 Contributions in the Year 2026
+> 🏆 353 Contributions in the Year 2026
  > 
 > 💼 Opted to Hire
  > 
@@ -35,21 +35,21 @@
 **I'm an Early 🐤** 
 
 ```text
-🌞 Morning                1454 commits        ████████░░░░░░░░░░░░░░░░░   31.07 % 
-🌆 Daytime                1072 commits        ██████░░░░░░░░░░░░░░░░░░░   22.91 % 
-🌃 Evening                1903 commits        ██████████░░░░░░░░░░░░░░░   40.66 % 
-🌙 Night                  251 commits         █░░░░░░░░░░░░░░░░░░░░░░░░   05.36 % 
+🌞 Morning                1456 commits        ████████░░░░░░░░░░░░░░░░░   31.06 % 
+🌆 Daytime                1078 commits        ██████░░░░░░░░░░░░░░░░░░░   22.99 % 
+🌃 Evening                1903 commits        ██████████░░░░░░░░░░░░░░░   40.59 % 
+🌙 Night                  251 commits         █░░░░░░░░░░░░░░░░░░░░░░░░   05.35 % 
 ```
 📅 **I'm Most Productive on Thursday** 
 
 ```text
-Monday                   419 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   08.95 % 
-Tuesday                  581 commits         ███░░░░░░░░░░░░░░░░░░░░░░   12.41 % 
-Wednesday                583 commits         ███░░░░░░░░░░░░░░░░░░░░░░   12.46 % 
-Thursday                 1001 commits        █████░░░░░░░░░░░░░░░░░░░░   21.39 % 
-Friday                   683 commits         ████░░░░░░░░░░░░░░░░░░░░░   14.59 % 
-Saturday                 875 commits         █████░░░░░░░░░░░░░░░░░░░░   18.70 % 
-Sunday                   538 commits         ███░░░░░░░░░░░░░░░░░░░░░░   11.50 % 
+Monday                   419 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   08.94 % 
+Tuesday                  581 commits         ███░░░░░░░░░░░░░░░░░░░░░░   12.39 % 
+Wednesday                583 commits         ███░░░░░░░░░░░░░░░░░░░░░░   12.44 % 
+Thursday                 1001 commits        █████░░░░░░░░░░░░░░░░░░░░   21.35 % 
+Friday                   686 commits         ████░░░░░░░░░░░░░░░░░░░░░   14.63 % 
+Saturday                 875 commits         █████░░░░░░░░░░░░░░░░░░░░   18.66 % 
+Sunday                   543 commits         ███░░░░░░░░░░░░░░░░░░░░░░   11.58 % 
 ```
 
 
@@ -59,17 +59,17 @@ Sunday                   538 commits         ███░░░░░░░░�
 🕑︎ Time Zone: Asia/Aden
 
 💬 Programming Languages: 
-JavaScript               5 hrs 2 mins        ████████░░░░░░░░░░░░░░░░░   32.50 % 
-Python                   4 hrs 42 mins       ████████░░░░░░░░░░░░░░░░░   30.32 % 
-JSON                     1 hr 41 mins        ███░░░░░░░░░░░░░░░░░░░░░░   10.93 % 
-YAML                     1 hr 11 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   07.72 % 
-C                        55 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   06.00 % 
+JavaScript               8 hrs 39 mins       ████████████░░░░░░░░░░░░░   46.93 % 
+Python                   4 hrs 43 mins       ██████░░░░░░░░░░░░░░░░░░░   25.58 % 
+JSON                     1 hr 53 mins        ███░░░░░░░░░░░░░░░░░░░░░░   10.24 % 
+YAML                     1 hr 11 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   06.50 % 
+Markdown                 44 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.98 % 
 
 🔥 Editors: 
-WebStorm                 8 hrs 7 mins        █████████████░░░░░░░░░░░░   52.33 % 
-PyCharm                  4 hrs 53 mins       ████████░░░░░░░░░░░░░░░░░   31.48 % 
-CLion                    2 hrs 17 mins       ████░░░░░░░░░░░░░░░░░░░░░   14.72 % 
-Visual Studio            13 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.47 % 
+WebStorm                 11 hrs 56 mins      ████████████████░░░░░░░░░   64.71 % 
+PyCharm                  4 hrs 54 mins       ███████░░░░░░░░░░░░░░░░░░   26.55 % 
+CLion                    1 hr 23 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   07.50 % 
+Visual Studio            13 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.24 % 
 ```
 
 🤖 **AI Coding This Week** 
@@ -95,7 +95,7 @@ Jupyter Notebook         1 repo              █░░░░░░░░░░�
 ![Lines of Code chart](https://raw.githubusercontent.com/MXD-K1/MXD-K1/main/assets/bar_graph.png)
 
 
- Last Updated on 28/11/2026 15:21:03 UTC
+ Last Updated on 29/11/2026 15:23:32 UTC
 <!--END_SECTION:waka-->
 
 -----------------------------------
