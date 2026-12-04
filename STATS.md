@@ -9,8 +9,8 @@
 -----------------------------------
 
 <!--START_SECTION:activity-->
-1. ℹ️ Labeled issue [#173](https://github.com/codehubbers/OrbitOS/issues/173) in [codehubbers/OrbitOS](https://github.com/codehubbers/OrbitOS)
-2. ℹ️ Labeled issue [#173](https://github.com/codehubbers/OrbitOS/issues/173) in [codehubbers/OrbitOS](https://github.com/codehubbers/OrbitOS)
+1. ℹ️ Unassigned issue [#108](https://github.com/codehubbers/OrbitOS/issues/108) in [codehubbers/OrbitOS](https://github.com/codehubbers/OrbitOS)
+2. ℹ️ Assigned issue [#108](https://github.com/codehubbers/OrbitOS/issues/108) in [codehubbers/OrbitOS](https://github.com/codehubbers/OrbitOS)
 <!--END_SECTION:activity-->
 
 <!--START_SECTION:waka-->
