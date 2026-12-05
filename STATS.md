@@ -14,9 +14,9 @@
 <!--END_SECTION:activity-->
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-635%20hrs%2027%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-637%20hrs%2029%20mins-blue?style=flat)
 
-![Profile Views](http://img.shields.io/badge/Profile%20Views-9-blue?style=flat)
+![Profile Views](http://img.shields.io/badge/Profile%20Views-7-blue?style=flat)
 
 ![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-2.68%20million%20lines%20of%20code-blue?style=flat)
 
@@ -24,7 +24,7 @@
 
 > 📦 218.4 kB Used in GitHub's Storage 
  > 
-> 🏆 373 Contributions in the Year 2026
+> 🏆 384 Contributions in the Year 2026
  > 
 > 💼 Opted to Hire
  > 
@@ -35,20 +35,20 @@
 **I'm an Early 🐤** 
 
 ```text
-🌞 Morning                1458 commits        ████████░░░░░░░░░░░░░░░░░   31.03 % 
+🌞 Morning                1459 commits        ████████░░░░░░░░░░░░░░░░░   31.05 % 
 🌆 Daytime                1084 commits        ██████░░░░░░░░░░░░░░░░░░░   23.07 % 
-🌃 Evening                1905 commits        ██████████░░░░░░░░░░░░░░░   40.55 % 
+🌃 Evening                1905 commits        ██████████░░░░░░░░░░░░░░░   40.54 % 
 🌙 Night                  251 commits         █░░░░░░░░░░░░░░░░░░░░░░░░   05.34 % 
 ```
 📅 **I'm Most Productive on Thursday** 
 
 ```text
 Monday                   419 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   08.92 % 
-Tuesday                  581 commits         ███░░░░░░░░░░░░░░░░░░░░░░   12.37 % 
+Tuesday                  581 commits         ███░░░░░░░░░░░░░░░░░░░░░░   12.36 % 
 Wednesday                583 commits         ███░░░░░░░░░░░░░░░░░░░░░░   12.41 % 
-Thursday                 1003 commits        █████░░░░░░░░░░░░░░░░░░░░   21.35 % 
-Friday                   689 commits         ████░░░░░░░░░░░░░░░░░░░░░   14.67 % 
-Saturday                 875 commits         █████░░░░░░░░░░░░░░░░░░░░   18.62 % 
+Thursday                 1003 commits        █████░░░░░░░░░░░░░░░░░░░░   21.34 % 
+Friday                   689 commits         ████░░░░░░░░░░░░░░░░░░░░░   14.66 % 
+Saturday                 876 commits         █████░░░░░░░░░░░░░░░░░░░░   18.64 % 
 Sunday                   548 commits         ███░░░░░░░░░░░░░░░░░░░░░░   11.66 % 
 ```
 
@@ -59,17 +59,17 @@ Sunday                   548 commits         ███░░░░░░░░�
 🕑︎ Time Zone: Asia/Aden
 
 💬 Programming Languages: 
-JavaScript               23 hrs 47 mins      ███████████████████░░░░░░   77.46 % 
-JSON                     3 hrs 42 mins       ███░░░░░░░░░░░░░░░░░░░░░░   12.08 % 
-Python                   2 hrs 38 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   08.58 % 
-Image (svg)              26 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.42 % 
-C                        3 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.18 % 
+JavaScript               22 hrs 9 mins       ████████████████████░░░░░   81.05 % 
+JSON                     3 hrs 31 mins       ███░░░░░░░░░░░░░░░░░░░░░░   12.91 % 
+Python                   1 hr 1 min          █░░░░░░░░░░░░░░░░░░░░░░░░   03.73 % 
+Image (svg)              26 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.59 % 
+Markdown                 3 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.24 % 
 
 🔥 Editors: 
-WebStorm                 27 hrs 58 mins      ███████████████████████░░   91.09 % 
-PyCharm                  2 hrs 38 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   08.59 % 
-CLion                    4 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.24 % 
-IntelliJ IDEA            1 min               ░░░░░░░░░░░░░░░░░░░░░░░░░   00.08 % 
+WebStorm                 26 hrs 13 mins      ████████████████████████░   95.91 % 
+PyCharm                  1 hr 1 min          █░░░░░░░░░░░░░░░░░░░░░░░░   03.73 % 
+CLion                    4 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.27 % 
+IntelliJ IDEA            1 min               ░░░░░░░░░░░░░░░░░░░░░░░░░   00.09 % 
 ```
 
 🤖 **AI Coding This Week** 
@@ -95,7 +95,7 @@ Jupyter Notebook         1 repo              █░░░░░░░░░░�
 ![Lines of Code chart](https://raw.githubusercontent.com/MXD-K1/MXD-K1/main/assets/bar_graph.png)
 
 
- Last Updated on 04/12/2026 14:37:56 UTC
+ Last Updated on 05/12/2026 15:28:19 UTC
 <!--END_SECTION:waka-->
 
 -----------------------------------
