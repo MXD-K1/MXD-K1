@@ -14,7 +14,7 @@
 <!--END_SECTION:activity-->
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-640%20hrs%2036%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-641%20hrs%2022%20mins-blue?style=flat)
 
 ![Profile Views](http://img.shields.io/badge/Profile%20Views-5-blue?style=flat)
 
@@ -24,7 +24,7 @@
 
 > 📦 218.4 kB Used in GitHub's Storage 
  > 
-> 🏆 388 Contributions in the Year 2026
+> 🏆 390 Contributions in the Year 2026
  > 
 > 💼 Opted to Hire
  > 
@@ -59,17 +59,17 @@ Sunday                   548 commits         ███░░░░░░░░�
 🕑︎ Time Zone: Asia/Aden
 
 💬 Programming Languages: 
-JavaScript               8 hrs 43 mins       ██████████████░░░░░░░░░░░   56.20 % 
-JSON                     3 hrs 28 mins       ██████░░░░░░░░░░░░░░░░░░░   22.36 % 
-Python                   2 hrs 48 mins       █████░░░░░░░░░░░░░░░░░░░░   18.08 % 
-Markdown                 27 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.94 % 
-HTML                     1 min               ░░░░░░░░░░░░░░░░░░░░░░░░░   00.16 % 
+JavaScript               4 hrs 1 min         ██████████░░░░░░░░░░░░░░░   41.01 % 
+Python                   3 hrs 25 mins       █████████░░░░░░░░░░░░░░░░   34.96 % 
+JSON                     1 hr 48 mins        █████░░░░░░░░░░░░░░░░░░░░   18.50 % 
+Markdown                 27 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.66 % 
+HTML                     1 min               ░░░░░░░░░░░░░░░░░░░░░░░░░   00.26 % 
 
 🔥 Editors: 
-WebStorm                 12 hrs 42 mins      ████████████████████░░░░░   81.79 % 
-PyCharm                  2 hrs 49 mins       █████░░░░░░░░░░░░░░░░░░░░   18.20 % 
+WebStorm                 6 hrs 20 mins       ████████████████░░░░░░░░░   64.71 % 
+PyCharm                  3 hrs 27 mins       █████████░░░░░░░░░░░░░░░░   35.27 % 
 Android Studio           0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.01 % 
-IntelliJ IDEA            0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
+IntelliJ IDEA            0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.01 % 
 ```
 
 🤖 **AI Coding This Week** 
@@ -95,7 +95,7 @@ Jupyter Notebook         1 repo              █░░░░░░░░░░�
 ![Lines of Code chart](https://raw.githubusercontent.com/MXD-K1/MXD-K1/main/assets/bar_graph.png)
 
 
- Last Updated on 09/12/2026 20:24:11 UTC
+ Last Updated on 10/12/2026 22:18:09 UTC
 <!--END_SECTION:waka-->
 
 -----------------------------------
