@@ -24,7 +24,7 @@
 
 > 📦 218.4 kB Used in GitHub's Storage 
  > 
-> 🏆 390 Contributions in the Year 2026
+> 🏆 392 Contributions in the Year 2026
  > 
 > 💼 Opted to Hire
  > 
@@ -59,16 +59,16 @@ Sunday                   548 commits         ███░░░░░░░░�
 🕑︎ Time Zone: Asia/Aden
 
 💬 Programming Languages: 
-JavaScript               4 hrs 1 min         ██████████░░░░░░░░░░░░░░░   41.01 % 
-Python                   3 hrs 25 mins       █████████░░░░░░░░░░░░░░░░   34.96 % 
-JSON                     1 hr 48 mins        █████░░░░░░░░░░░░░░░░░░░░   18.50 % 
-Markdown                 27 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.66 % 
-HTML                     1 min               ░░░░░░░░░░░░░░░░░░░░░░░░░   00.26 % 
+JavaScript               2 hrs 27 mins       ██████████░░░░░░░░░░░░░░░   41.32 % 
+Python                   2 hrs 25 mins       ██████████░░░░░░░░░░░░░░░   40.77 % 
+JSON                     32 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   09.06 % 
+Markdown                 27 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   07.70 % 
+HTML                     1 min               ░░░░░░░░░░░░░░░░░░░░░░░░░   00.43 % 
 
 🔥 Editors: 
-WebStorm                 6 hrs 20 mins       ████████████████░░░░░░░░░   64.71 % 
-PyCharm                  3 hrs 27 mins       █████████░░░░░░░░░░░░░░░░   35.27 % 
-Android Studio           0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.01 % 
+WebStorm                 3 hrs 29 mins       ███████████████░░░░░░░░░░   58.69 % 
+PyCharm                  2 hrs 27 mins       ██████████░░░░░░░░░░░░░░░   41.28 % 
+Android Studio           0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.02 % 
 IntelliJ IDEA            0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.01 % 
 ```
 
@@ -95,7 +95,7 @@ Jupyter Notebook         1 repo              █░░░░░░░░░░�
 ![Lines of Code chart](https://raw.githubusercontent.com/MXD-K1/MXD-K1/main/assets/bar_graph.png)
 
 
- Last Updated on 10/12/2026 22:18:09 UTC
+ Last Updated on 11/12/2026 23:10:12 UTC
 <!--END_SECTION:waka-->
 
 -----------------------------------
