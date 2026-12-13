@@ -59,17 +59,16 @@ Sunday                   548 commits         ███░░░░░░░░�
 🕑︎ Time Zone: Asia/Aden
 
 💬 Programming Languages: 
-Python                   2 hrs 26 mins       ████████████░░░░░░░░░░░░░   47.76 % 
-JavaScript               1 hr 38 mins        ████████░░░░░░░░░░░░░░░░░   32.23 % 
-JSON                     33 mins             ███░░░░░░░░░░░░░░░░░░░░░░   10.96 % 
-Markdown                 23 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   07.80 % 
-HTML                     1 min               ░░░░░░░░░░░░░░░░░░░░░░░░░   00.50 % 
+Python                   2 hrs 26 mins       █████████████░░░░░░░░░░░░   53.22 % 
+JavaScript               1 hr 38 mins        █████████░░░░░░░░░░░░░░░░   35.92 % 
+JSON                     25 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   09.15 % 
+HTML                     1 min               ░░░░░░░░░░░░░░░░░░░░░░░░░   00.55 % 
+Markdown                 0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.32 % 
 
 🔥 Editors: 
-WebStorm                 2 hrs 38 mins       █████████████░░░░░░░░░░░░   51.61 % 
-PyCharm                  2 hrs 28 mins       ████████████░░░░░░░░░░░░░   48.35 % 
-Android Studio           0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.02 % 
-IntelliJ IDEA            0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.01 % 
+PyCharm                  2 hrs 28 mins       █████████████░░░░░░░░░░░░   53.89 % 
+WebStorm                 2 hrs 6 mins        ████████████░░░░░░░░░░░░░   46.09 % 
+Android Studio           0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.03 % 
 ```
 
 🤖 **AI Coding This Week** 
@@ -95,7 +94,7 @@ Jupyter Notebook         1 repo              █░░░░░░░░░░�
 ![Lines of Code chart](https://raw.githubusercontent.com/MXD-K1/MXD-K1/main/assets/bar_graph.png)
 
 
- Last Updated on 12/12/2026 21:55:29 UTC
+ Last Updated on 13/12/2026 21:12:29 UTC
 <!--END_SECTION:waka-->
 
 -----------------------------------
