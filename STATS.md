@@ -16,7 +16,7 @@
 <!--START_SECTION:waka-->
 ![Code Time](http://img.shields.io/badge/Code%20Time-642%20hrs%2034%20mins-blue?style=flat)
 
-![Profile Views](http://img.shields.io/badge/Profile%20Views-5-blue?style=flat)
+![Profile Views](http://img.shields.io/badge/Profile%20Views-1-blue?style=flat)
 
 ![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-2.68%20million%20lines%20of%20code-blue?style=flat)
 
@@ -59,16 +59,15 @@ Sunday                   548 commits         ███░░░░░░░░�
 🕑︎ Time Zone: Asia/Aden
 
 💬 Programming Languages: 
-Python                   2 hrs 26 mins       █████████████░░░░░░░░░░░░   53.22 % 
-JavaScript               1 hr 38 mins        █████████░░░░░░░░░░░░░░░░   35.92 % 
-JSON                     25 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   09.15 % 
-HTML                     1 min               ░░░░░░░░░░░░░░░░░░░░░░░░░   00.55 % 
-Markdown                 0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.32 % 
+JavaScript               1 hr 25 mins        ███████████░░░░░░░░░░░░░░   43.86 % 
+Python                   1 hr 22 mins        ███████████░░░░░░░░░░░░░░   42.07 % 
+JSON                     24 mins             ███░░░░░░░░░░░░░░░░░░░░░░   12.45 % 
+HTML                     1 min               ░░░░░░░░░░░░░░░░░░░░░░░░░   00.78 % 
+GitIgnore file           0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.37 % 
 
 🔥 Editors: 
-PyCharm                  2 hrs 28 mins       █████████████░░░░░░░░░░░░   53.89 % 
-WebStorm                 2 hrs 6 mins        ████████████░░░░░░░░░░░░░   46.09 % 
-Android Studio           0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.03 % 
+WebStorm                 1 hr 52 mins        ██████████████░░░░░░░░░░░   57.56 % 
+PyCharm                  1 hr 23 mins        ███████████░░░░░░░░░░░░░░   42.44 % 
 ```
 
 🤖 **AI Coding This Week** 
@@ -94,7 +93,7 @@ Jupyter Notebook         1 repo              █░░░░░░░░░░�
 ![Lines of Code chart](https://raw.githubusercontent.com/MXD-K1/MXD-K1/main/assets/bar_graph.png)
 
 
- Last Updated on 13/12/2026 21:12:29 UTC
+ Last Updated on 15/12/2026 01:10:01 UTC
 <!--END_SECTION:waka-->
 
 -----------------------------------
