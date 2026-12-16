@@ -59,15 +59,15 @@ Sunday                   548 commits         ███░░░░░░░░�
 🕑︎ Time Zone: Asia/Aden
 
 💬 Programming Languages: 
-JavaScript               1 hr 25 mins        ███████████░░░░░░░░░░░░░░   43.86 % 
-Python                   1 hr 22 mins        ███████████░░░░░░░░░░░░░░   42.07 % 
-JSON                     24 mins             ███░░░░░░░░░░░░░░░░░░░░░░   12.45 % 
-HTML                     1 min               ░░░░░░░░░░░░░░░░░░░░░░░░░   00.78 % 
-GitIgnore file           0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.37 % 
+JavaScript               1 hr 12 mins        ███████████████░░░░░░░░░░   61.59 % 
+Python                   38 mins             ████████░░░░░░░░░░░░░░░░░   32.25 % 
+JSON                     6 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   05.09 % 
+GitIgnore file           0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.61 % 
+Bash                     0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.47 % 
 
 🔥 Editors: 
-WebStorm                 1 hr 52 mins        ██████████████░░░░░░░░░░░   57.56 % 
-PyCharm                  1 hr 23 mins        ███████████░░░░░░░░░░░░░░   42.44 % 
+WebStorm                 1 hr 19 mins        █████████████████░░░░░░░░   67.15 % 
+PyCharm                  38 mins             ████████░░░░░░░░░░░░░░░░░   32.85 % 
 ```
 
 🤖 **AI Coding This Week** 
@@ -79,11 +79,11 @@ No AI Coding Activity Tracked This Week
 **I Mostly Code in Python** 
 
 ```text
-Python                   13 repos            █████████░░░░░░░░░░░░░░░░   35.14 % 
-C                        13 repos            █████████░░░░░░░░░░░░░░░░   35.14 % 
-C++                      1 repo              █░░░░░░░░░░░░░░░░░░░░░░░░   02.70 % 
-Shell                    1 repo              █░░░░░░░░░░░░░░░░░░░░░░░░   02.70 % 
-Jupyter Notebook         1 repo              █░░░░░░░░░░░░░░░░░░░░░░░░   02.70 % 
+Python                   14 repos            █████████░░░░░░░░░░░░░░░░   36.84 % 
+C                        13 repos            █████████░░░░░░░░░░░░░░░░   34.21 % 
+C++                      1 repo              █░░░░░░░░░░░░░░░░░░░░░░░░   02.63 % 
+Shell                    1 repo              █░░░░░░░░░░░░░░░░░░░░░░░░   02.63 % 
+Jupyter Notebook         1 repo              █░░░░░░░░░░░░░░░░░░░░░░░░   02.63 % 
 ```
 
 
@@ -93,7 +93,7 @@ Jupyter Notebook         1 repo              █░░░░░░░░░░�
 ![Lines of Code chart](https://raw.githubusercontent.com/MXD-K1/MXD-K1/main/assets/bar_graph.png)
 
 
- Last Updated on 15/12/2026 01:10:01 UTC
+ Last Updated on 16/12/2026 02:09:14 UTC
 <!--END_SECTION:waka-->
 
 -----------------------------------
