@@ -24,7 +24,7 @@
 
 > 📦 218.4 kB Used in GitHub's Storage 
  > 
-> 🏆 393 Contributions in the Year 2026
+> 🏆 394 Contributions in the Year 2026
  > 
 > 💼 Opted to Hire
  > 
@@ -59,13 +59,10 @@ Sunday                   548 commits         ███░░░░░░░░�
 🕑︎ Time Zone: Asia/Aden
 
 💬 Programming Languages: 
-JavaScript               1 hr 9 mins         █████████████████░░░░░░░░   69.23 % 
-Python                   29 mins             ███████░░░░░░░░░░░░░░░░░░   29.51 % 
-JSON                     1 min               ░░░░░░░░░░░░░░░░░░░░░░░░░   01.26 % 
+Python                   28 mins             █████████████████████████   100.00 % 
 
 🔥 Editors: 
-WebStorm                 1 hr 10 mins        ██████████████████░░░░░░░   70.49 % 
-PyCharm                  29 mins             ███████░░░░░░░░░░░░░░░░░░   29.51 % 
+PyCharm                  28 mins             █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
@@ -91,7 +88,7 @@ Jupyter Notebook         1 repo              █░░░░░░░░░░�
 ![Lines of Code chart](https://raw.githubusercontent.com/MXD-K1/MXD-K1/main/assets/bar_graph.png)
 
 
- Last Updated on 18/12/2026 12:22:11 UTC
+ Last Updated on 19/12/2026 11:47:13 UTC
 <!--END_SECTION:waka-->
 
 -----------------------------------
