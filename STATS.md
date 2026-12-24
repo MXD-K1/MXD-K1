@@ -14,7 +14,7 @@
 <!--END_SECTION:activity-->
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-644%20hrs%2040%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-648%20hrs%2021%20mins-blue?style=flat)
 
 ![Profile Views](http://img.shields.io/badge/Profile%20Views-1-blue?style=flat)
 
@@ -59,15 +59,14 @@ Sunday                   548 commits         ███░░░░░░░░�
 🕑︎ Time Zone: Asia/Aden
 
 💬 Programming Languages: 
-JavaScript               2 hrs 12 mins       ██████████████░░░░░░░░░░░   55.05 % 
-JSON                     1 hr 16 mins        ████████░░░░░░░░░░░░░░░░░   31.70 % 
-Python                   28 mins             ███░░░░░░░░░░░░░░░░░░░░░░   11.92 % 
-HTML                     1 min               ░░░░░░░░░░░░░░░░░░░░░░░░░   00.66 % 
-Git Hook                 0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.24 % 
+JavaScript               3 hrs 57 mins       ███████████████████░░░░░░   74.20 % 
+JSON                     1 hr 17 mins        ██████░░░░░░░░░░░░░░░░░░░   24.10 % 
+Other                    2 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.69 % 
+HTML                     1 min               ░░░░░░░░░░░░░░░░░░░░░░░░░   00.50 % 
+Git Hook                 0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.18 % 
 
 🔥 Editors: 
-WebStorm                 3 hrs 32 mins       ██████████████████████░░░   88.08 % 
-PyCharm                  28 mins             ███░░░░░░░░░░░░░░░░░░░░░░   11.92 % 
+WebStorm                 5 hrs 20 mins       █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
@@ -93,7 +92,7 @@ Jupyter Notebook         1 repo              █░░░░░░░░░░�
 ![Lines of Code chart](https://raw.githubusercontent.com/MXD-K1/MXD-K1/main/assets/bar_graph.png)
 
 
- Last Updated on 23/12/2026 13:30:26 UTC
+ Last Updated on 24/12/2026 13:36:31 UTC
 <!--END_SECTION:waka-->
 
 -----------------------------------
