@@ -14,7 +14,7 @@
 <!--END_SECTION:activity-->
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-653%20hrs%2043%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-654%20hrs%2058%20mins-blue?style=flat)
 
 ![Profile Views](http://img.shields.io/badge/Profile%20Views-1-blue?style=flat)
 
@@ -24,31 +24,31 @@
 
 > 📦 218.4 kB Used in GitHub's Storage 
  > 
-> 🏆 413 Contributions in the Year 2026
+> 🏆 417 Contributions in the Year 2026
  > 
 > 💼 Opted to Hire
  > 
 > 📜 11 Public Repositories 
  > 
-> 🔑 22 Private Repositories 
+> 🔑 23 Private Repositories 
  > 
 **I'm an Early 🐤** 
 
 ```text
 🌞 Morning                1460 commits        ████████░░░░░░░░░░░░░░░░░   31.00 % 
-🌆 Daytime                1086 commits        ██████░░░░░░░░░░░░░░░░░░░   23.06 % 
-🌃 Evening                1913 commits        ██████████░░░░░░░░░░░░░░░   40.62 % 
+🌆 Daytime                1085 commits        ██████░░░░░░░░░░░░░░░░░░░   23.04 % 
+🌃 Evening                1914 commits        ██████████░░░░░░░░░░░░░░░   40.64 % 
 🌙 Night                  251 commits         █░░░░░░░░░░░░░░░░░░░░░░░░   05.33 % 
 ```
 📅 **I'm Most Productive on Thursday** 
 
 ```text
 Monday                   422 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   08.96 % 
-Tuesday                  581 commits         ███░░░░░░░░░░░░░░░░░░░░░░   12.34 % 
-Wednesday                584 commits         ███░░░░░░░░░░░░░░░░░░░░░░   12.40 % 
+Tuesday                  582 commits         ███░░░░░░░░░░░░░░░░░░░░░░   12.36 % 
+Wednesday                586 commits         ███░░░░░░░░░░░░░░░░░░░░░░   12.44 % 
 Thursday                 1003 commits        █████░░░░░░░░░░░░░░░░░░░░   21.30 % 
 Friday                   694 commits         ████░░░░░░░░░░░░░░░░░░░░░   14.73 % 
-Saturday                 878 commits         █████░░░░░░░░░░░░░░░░░░░░   18.64 % 
+Saturday                 875 commits         █████░░░░░░░░░░░░░░░░░░░░   18.58 % 
 Sunday                   548 commits         ███░░░░░░░░░░░░░░░░░░░░░░   11.63 % 
 ```
 
@@ -59,14 +59,14 @@ Sunday                   548 commits         ███░░░░░░░░�
 🕑︎ Time Zone: Asia/Aden
 
 💬 Programming Languages: 
-JavaScript               8 hrs 43 mins       ████████████████████████░   96.10 % 
-Text                     18 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.31 % 
-Other                    2 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.41 % 
-JSON                     0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.14 % 
-TypeScript               0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.04 % 
+JavaScript               7 hrs 58 mins       ████████████████████████░   95.06 % 
+Text                     18 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.59 % 
+JSON                     2 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.46 % 
+Other                    2 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.44 % 
+YAML                     0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.15 % 
 
 🔥 Editors: 
-WebStorm                 9 hrs 4 mins        █████████████████████████   100.00 % 
+WebStorm                 8 hrs 23 mins       █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
@@ -78,11 +78,11 @@ No AI Coding Activity Tracked This Week
 **I Mostly Code in Python** 
 
 ```text
-Python                   14 repos            █████████░░░░░░░░░░░░░░░░   36.84 % 
-C                        13 repos            █████████░░░░░░░░░░░░░░░░   34.21 % 
-C++                      1 repo              █░░░░░░░░░░░░░░░░░░░░░░░░   02.63 % 
-Shell                    1 repo              █░░░░░░░░░░░░░░░░░░░░░░░░   02.63 % 
-Jupyter Notebook         1 repo              █░░░░░░░░░░░░░░░░░░░░░░░░   02.63 % 
+Python                   14 repos            █████████░░░░░░░░░░░░░░░░   37.84 % 
+C                        13 repos            █████████░░░░░░░░░░░░░░░░   35.14 % 
+C++                      1 repo              █░░░░░░░░░░░░░░░░░░░░░░░░   02.70 % 
+Shell                    1 repo              █░░░░░░░░░░░░░░░░░░░░░░░░   02.70 % 
+Jupyter Notebook         1 repo              █░░░░░░░░░░░░░░░░░░░░░░░░   02.70 % 
 ```
 
 
@@ -92,7 +92,7 @@ Jupyter Notebook         1 repo              █░░░░░░░░░░�
 ![Lines of Code chart](https://raw.githubusercontent.com/MXD-K1/MXD-K1/main/assets/bar_graph.png)
 
 
- Last Updated on 29/12/2026 14:50:33 UTC
+ Last Updated on 30/12/2026 13:58:25 UTC
 <!--END_SECTION:waka-->
 
 -----------------------------------
