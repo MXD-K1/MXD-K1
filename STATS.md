@@ -9,8 +9,8 @@
 -----------------------------------
 
 <!--START_SECTION:activity-->
-1. 🔒 Closed issue [#313](https://github.com/codehubbers/OrbitOS/issues/313) in [codehubbers/OrbitOS](https://github.com/codehubbers/OrbitOS)
-2. 🗣 Commented on [#280](https://github.com/codehubbers/OrbitOS/pull/280#issuecomment-8217417542) in [codehubbers/OrbitOS](https://github.com/codehubbers/OrbitOS)
+1. 🗣 Commented on [#326](https://github.com/codehubbers/OrbitOS/pull/326#issuecomment-8251628712) in [codehubbers/OrbitOS](https://github.com/codehubbers/OrbitOS)
+2. 🗣 Commented on [#280](https://github.com/codehubbers/OrbitOS/pull/280#issuecomment-8234964333) in [codehubbers/OrbitOS](https://github.com/codehubbers/OrbitOS)
 <!--END_SECTION:activity-->
 
 <!--START_SECTION:waka-->
