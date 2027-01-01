@@ -18,13 +18,13 @@
 
 ![Profile Views](http://img.shields.io/badge/Profile%20Views-2-blue?style=flat)
 
-![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-2.68%20million%20lines%20of%20code-blue?style=flat)
+![Lines of code](https://img.shields.io/badge/From%20Hello%20World%20I%27ve%20Written-2.69%20million%20lines%20of%20code-blue?style=flat)
 
 **🐱 My GitHub Data** 
 
 > 📦 218.4 kB Used in GitHub's Storage 
  > 
-> 🏆 429 Contributions in the Year 2026
+> 🏆 1 Contributions in the Year 2027
  > 
 > 💼 Opted to Hire
  > 
@@ -35,21 +35,21 @@
 **I'm an Early 🐤** 
 
 ```text
-🌞 Morning                1460 commits        ████████░░░░░░░░░░░░░░░░░   30.97 % 
-🌆 Daytime                1085 commits        ██████░░░░░░░░░░░░░░░░░░░   23.01 % 
-🌃 Evening                1917 commits        ██████████░░░░░░░░░░░░░░░   40.66 % 
-🌙 Night                  253 commits         █░░░░░░░░░░░░░░░░░░░░░░░░   05.37 % 
+🌞 Morning                1460 commits        ████████░░░░░░░░░░░░░░░░░   30.91 % 
+🌆 Daytime                1085 commits        ██████░░░░░░░░░░░░░░░░░░░   22.97 % 
+🌃 Evening                1926 commits        ██████████░░░░░░░░░░░░░░░   40.77 % 
+🌙 Night                  253 commits         █░░░░░░░░░░░░░░░░░░░░░░░░   05.36 % 
 ```
 📅 **I'm Most Productive on Thursday** 
 
 ```text
-Monday                   422 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   08.95 % 
-Tuesday                  582 commits         ███░░░░░░░░░░░░░░░░░░░░░░   12.34 % 
-Wednesday                589 commits         ███░░░░░░░░░░░░░░░░░░░░░░   12.49 % 
-Thursday                 1005 commits        █████░░░░░░░░░░░░░░░░░░░░   21.31 % 
-Friday                   694 commits         ████░░░░░░░░░░░░░░░░░░░░░   14.72 % 
-Saturday                 875 commits         █████░░░░░░░░░░░░░░░░░░░░   18.56 % 
-Sunday                   548 commits         ███░░░░░░░░░░░░░░░░░░░░░░   11.62 % 
+Monday                   422 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   08.93 % 
+Tuesday                  582 commits         ███░░░░░░░░░░░░░░░░░░░░░░   12.32 % 
+Wednesday                589 commits         ███░░░░░░░░░░░░░░░░░░░░░░   12.47 % 
+Thursday                 1014 commits        █████░░░░░░░░░░░░░░░░░░░░   21.46 % 
+Friday                   694 commits         ████░░░░░░░░░░░░░░░░░░░░░   14.69 % 
+Saturday                 875 commits         █████░░░░░░░░░░░░░░░░░░░░   18.52 % 
+Sunday                   548 commits         ███░░░░░░░░░░░░░░░░░░░░░░   11.60 % 
 ```
 
 
@@ -59,23 +59,23 @@ Sunday                   548 commits         ███░░░░░░░░�
 🕑︎ Time Zone: Asia/Aden
 
 💬 Programming Languages: 
-JavaScript               9 hrs 58 mins       ███████████████████████░░   90.33 % 
-Text                     19 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.96 % 
-Other                    13 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.09 % 
-JSON                     12 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.84 % 
-Markdown                 8 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.34 % 
+JavaScript               10 hrs 48 mins      ███████████████████░░░░░░   77.75 % 
+JSON                     2 hrs 13 mins       ████░░░░░░░░░░░░░░░░░░░░░   16.04 % 
+Text                     19 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.35 % 
+Other                    13 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.66 % 
+Markdown                 8 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.06 % 
 
 🔥 Editors: 
-WebStorm                 10 hrs 54 mins      █████████████████████████   98.68 % 
-PyCharm                  8 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.32 % 
+WebStorm                 13 hrs 45 mins      █████████████████████████   98.95 % 
+PyCharm                  8 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.05 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 14 mins (2.11%)
+⏱ AI Coding Time: 14 mins (1.68%)
 
-✍️ 0 lines written by AI, 310 lines written by hand (0.0% AI-written)
+✍️ 0 lines written by AI, 319 lines written by hand (0.0% AI-written)
 
 🔤 102,261 Input Tokens, 3,193 Output Tokens
 
@@ -109,7 +109,7 @@ Jupyter Notebook         1 repo              █░░░░░░░░░░�
 ![Lines of Code chart](https://raw.githubusercontent.com/MXD-K1/MXD-K1/main/assets/bar_graph.png)
 
 
- Last Updated on 31/12/2026 14:12:26 UTC
+ Last Updated on 01/01/2027 14:48:12 UTC
 <!--END_SECTION:waka-->
 
 -----------------------------------
